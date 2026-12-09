@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Yosra Rouissi — Développeuse Drupal Senior | Tech Lead, Référente TMA & Architecture SDC</title>
   <meta name="description" content="Portfolio de Yosra Rouissi, Développeuse Drupal Senior, Tech Lead & Référente TMA. 8 ans d'expertise Drupal 7 à 11, SDC, Twig, migrations à fort volume et DevOps.">
-  
+
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Yosra Rouissi — Développeuse Drupal Senior | Tech Lead & Référente TMA">
-  <meta property="og:description" content="8 ans d'expérience (dont 4 ans Référente TMA N2/N3) : Drupal 7 à 11, SDC, Twig, BNU Strasbourg, SYGEFOR, PSL, AgroParisTech, SPL Val de Seine.">
+  <meta property="og:title" content="Yosra Rouissi — Senior Drupal Developer | Tech Lead & TMA Lead">
+  <meta property="og:description" content="8 years of experience (including 4 years as TMA & N2/N3 Lead): Drupal 7 to 11, SDC, Twig, BNU Strasbourg, SYGEFOR, PSL, AgroParisTech, SPL Val de Seine.">
   <meta property="og:url" content="https://rouissiyosra.github.io/portfolio/">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  
+
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -97,26 +97,30 @@
         </div>
         <div class="leading-tight">
           <span class="font-display font-bold text-slate-900 dark:text-white block text-sm sm:text-base">Yosra Rouissi</span>
-          <span class="text-[11px] font-medium text-drupal dark:text-drupal-light block">Tech Lead Drupal & Référente TMA</span>
+          <span data-i18n="nav_role" class="text-[11px] font-medium text-drupal dark:text-drupal-light block">Tech Lead Drupal & Référente TMA</span>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#expertise" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Compétences</a>
-        <a href="#projets" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Réalisations</a>
-        <a href="#clients" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Références</a>
-        <a href="#parcours" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Parcours</a>
-        <a href="#contact" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Contact</a>
+      <nav class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#expertise" data-i18n="nav_skills" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Compétences</a>
+        <a href="#projets" data-i18n="nav_projects" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Réalisations</a>
+        <a href="#clients" data-i18n="nav_clients" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Références</a>
+        <a href="#cv-complet" data-i18n="nav_cv_sec" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">CV Complet</a>
+        <a href="#contact" data-i18n="nav_contact" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Contact</a>
       </nav>
 
       <div class="flex items-center gap-2 sm:gap-3">
+        <button onclick="toggleLang()" id="lang-btn" class="px-2.5 h-9 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-900 text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-drupal transition-all" aria-label="Switch language">
+          EN
+        </button>
+
         <button onclick="toggleTheme()" class="w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-900 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:border-drupal transition-all" aria-label="Thème">
           <i id="theme-icon" class="fa-solid fa-moon"></i>
         </button>
 
         <button onclick="openCVModal()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-drupal hover:bg-drupal-dark text-white text-xs sm:text-sm font-semibold shadow-sm transition-all">
           <i class="fa-solid fa-file-arrow-down"></i>
-          <span>CV Officiel</span>
+          <span data-i18n="cv_btn">CV PDF / A4</span>
         </button>
       </div>
     </div>
@@ -127,31 +131,31 @@
     <!-- HERO SECTION -->
     <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-16 sm:pb-24">
       <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        
+
         <div class="lg:col-span-7 space-y-6 reveal is-visible">
           <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800/70 text-emerald-700 dark:text-emerald-300 text-xs font-semibold">
             <span class="relative flex h-2.5 w-2.5">
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
             </span>
-            <span>Tech Lead • Référente TMA & Architecture SDC • Remote / Hybride</span>
+            <span data-i18n="hero_badge">Tech Lead • Référente TMA & Architecture SDC • Remote / Hybride</span>
           </div>
 
-          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.1rem] text-slate-900 dark:text-white leading-[1.15] tracking-tight">
+          <h1 data-i18n="hero_title" class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.1rem] text-slate-900 dark:text-white leading-[1.15] tracking-tight">
             Développeuse <span class="text-transparent bg-clip-text bg-gradient-to-r from-drupal to-drupal-light">Drupal Senior</span> & Tech Lead
           </h1>
 
-          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+          <p data-i18n="hero_desc" class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
             <strong>8 ans d'expérience</strong> (dont <strong>4 ans en tant que Référente TMA et support N2/N3</strong>) dans l'architecture et le MCO d'écosystèmes <strong>Drupal 7 à 11</strong> pour de grands établissements publics et universitaires français. Spécialiste backend complexe, migrations à fort volume, thématisation <strong>SDC / Twig</strong> et DevOps (Docker, DDEV, Solr).
           </p>
 
           <div class="flex flex-wrap items-center gap-3.5 pt-2">
             <a href="#contact" class="px-6 py-3 rounded-xl bg-drupal hover:bg-drupal-dark text-white font-semibold text-sm shadow-md transition-all flex items-center gap-2">
-              <i class="fa-solid fa-paper-plane"></i> Me contacter
+              <i class="fa-solid fa-paper-plane"></i> <span data-i18n="cta_contact">Me contacter</span>
             </a>
-            <a href="#projets" class="px-6 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-drupal text-slate-700 dark:text-slate-200 font-semibold text-sm transition-all flex items-center gap-2">
-              <i class="fa-solid fa-terminal text-drupal dark:text-drupal-light"></i> Tester le terminal Drush
-            </a>
+            <button onclick="openCVModal()" class="px-6 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-drupal text-slate-700 dark:text-slate-200 font-semibold text-sm transition-all flex items-center gap-2">
+              <i class="fa-solid fa-file-pdf text-drupal dark:text-drupal-light"></i> <span data-i18n="cta_cv_pdf">Voir / Imprimer le CV</span>
+            </button>
           </div>
 
           <!-- Chiffres clés -->
@@ -160,19 +164,19 @@
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
                 <span class="counter" data-target="8">8</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
               </div>
-              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Ans d'expérience Drupal</p>
+              <p data-i18n="stat_exp" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Ans d'expérience Drupal</p>
             </div>
             <div>
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
-                <span class="counter" data-target="4">4</span><span class="text-drupal dark:text-drupal-light ml-0.5">&nbsp;ans</span>
+                <span class="counter" data-target="4">4</span><span data-i18n="stat_yrs_suffix" class="text-drupal dark:text-drupal-light ml-1 text-lg">&nbsp;ans</span>
               </div>
-              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Référente TMA & N2/N3</p>
+              <p data-i18n="stat_tma" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Référente TMA & N2/N3</p>
             </div>
             <div>
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
                 <span>D7→D11</span>
               </div>
-              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Migrations Maîtrisées</p>
+              <p data-i18n="stat_mig" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Migrations Maîtrisées</p>
             </div>
           </div>
         </div>
@@ -190,7 +194,7 @@
               <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 font-mono text-[10px] font-bold">ONLINE</span>
             </div>
 
-            <p class="text-[11px] text-slate-400 mb-2">Cliquez sur une commande pour simuler un diagnostic :</p>
+            <p data-i18n="term_hint" class="text-[11px] text-slate-400 mb-2">Cliquez sur une commande pour simuler un diagnostic :</p>
             <div class="flex flex-wrap gap-1.5 mb-3">
               <button onclick="runTerminal('status')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">drush status</button>
               <button onclick="runTerminal('solr')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">solr-heap</button>
@@ -203,7 +207,7 @@
               <span class="text-slate-300">⚡ Project started successfully. URL: https://bnu-strasbourg.ddev.site</span><br>
               $ drush status<br>
               <span class="text-slate-300"> Drupal version : 11.2.0<br> PHP version    : 8.3.4<br> Database driver: mysql / mariadb<br> Server OS      : Linux (prod24)</span><br>
-              <span class="text-drupal-light">✨ Cadrage, architecture SDC, migrations & MCO prêts !</span>
+              <span data-i18n="term_ready" class="text-drupal-light">✨ Cadrage, architecture SDC, migrations & MCO prêts !</span>
             </div>
           </div>
         </div>
@@ -216,16 +220,16 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
           <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Expertise & Stack Technique</span>
-            <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Domaines de Maîtrise</h2>
+            <span data-i18n="skills_kicker" class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Expertise & Stack Technique</span>
+            <h2 data-i18n="skills_title" class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Domaines de Maîtrise</h2>
           </div>
 
           <div class="flex flex-wrap gap-2" id="skill-filters">
-            <button onclick="filterSkills('all', this)" class="skill-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-drupal text-white transition-all">Tout voir</button>
-            <button onclick="filterSkills('drupal', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">Drupal 7 à 11</button>
-            <button onclick="filterSkills('frontend', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">SDC & Twig</button>
-            <button onclick="filterSkills('data', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">Migrations & SQL</button>
-            <button onclick="filterSkills('devops', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">DevOps, Solr & Outils</button>
+            <button onclick="filterSkills('all', this)" data-i18n="filter_all" class="skill-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-drupal text-white transition-all">Tout voir</button>
+            <button onclick="filterSkills('drupal', this)" data-i18n="filter_drupal" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">Drupal 7 à 11</button>
+            <button onclick="filterSkills('frontend', this)" data-i18n="filter_frontend" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">SDC & Twig</button>
+            <button onclick="filterSkills('data', this)" data-i18n="filter_data" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">Migrations & SQL</button>
+            <button onclick="filterSkills('devops', this)" data-i18n="filter_devops" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">DevOps, Solr & Outils</button>
           </div>
         </div>
 
@@ -234,8 +238,8 @@
             <div class="w-11 h-11 rounded-xl bg-drupal/10 text-drupal dark:text-drupal-light flex items-center justify-center text-xl mb-4">
               <i class="fa-brands fa-drupal"></i>
             </div>
-            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">CMS & Frameworks</h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <h3 data-i18n="sk1_title" class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">CMS & Frameworks</h3>
+            <p data-i18n="sk1_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Drupal 7, 8, 9, 10, 11 (Core, API, Drush), CKEditor 5, SimpleSAMLphp, LDAP, Webforms Antibot et support N2/N3.
             </p>
             <div class="flex flex-wrap gap-1.5">
@@ -249,8 +253,8 @@
             <div class="w-11 h-11 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center text-xl mb-4">
               <i class="fa-solid fa-layer-group"></i>
             </div>
-            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">Frontend & Thématisation</h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <h3 data-i18n="sk2_title" class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">Frontend & Thématisation</h3>
+            <p data-i18n="sk2_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Architecture Single Directory Components (SDC), Twig modulaire, BEM, Storybook, Swiper JS, CSS3/SASS et ES6/ESM.
             </p>
             <div class="flex flex-wrap gap-1.5">
@@ -264,8 +268,8 @@
             <div class="w-11 h-11 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center text-xl mb-4">
               <i class="fa-solid fa-database"></i>
             </div>
-            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">Ingénierie de Données</h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <h3 data-i18n="sk3_title" class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">Ingénierie de Données</h3>
+            <p data-i18n="sk3_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Migrate API, Custom Source Plugins, scripts SQL, MySQL, MariaDB, résolution de troncatures et API Tourinsoft / Mailchimp.
             </p>
             <div class="flex flex-wrap gap-1.5">
@@ -279,8 +283,8 @@
             <div class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xl mb-4">
               <i class="fa-solid fa-server"></i>
             </div>
-            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">DevOps, Serveurs & Outils</h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <h3 data-i18n="sk4_title" class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">DevOps, Serveurs & Outils</h3>
+            <p data-i18n="sk4_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Docker, DDEV, Apache Solr (Heap & facettes), Nginx/Apache, Linux, SSH, Memcache, Git/GitLab, Redmine, Jira, PHPStorm.
             </p>
             <div class="flex flex-wrap gap-1.5">
@@ -296,9 +300,9 @@
     <!-- RÉALISATIONS & PROJETS MAJEURS -->
     <section id="projets" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6">
       <div class="max-w-2xl mb-12 reveal">
-        <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Réalisations Clés</span>
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Projets & Architectures Institutionnelles</h2>
-        <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+        <span data-i18n="proj_kicker" class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Réalisations Clés</span>
+        <h2 data-i18n="proj_title" class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Projets & Architectures Institutionnelles</h2>
+        <p data-i18n="proj_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-2">
           Conception, architecture technique, TMA N2/N3 et administration système de plateformes à fort trafic.
         </p>
       </div>
@@ -308,13 +312,13 @@
         <article class="spotlight-card reveal p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-drupal/10 text-drupal dark:text-drupal-light">BNU STRASBOURG • 2020–Présent</span>
-              <a href="https://www.bnu.fr" target="_blank" rel="noopener" class="text-xs text-drupal hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Site</a>
+              <span data-i18n="p1_tag" class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-drupal/10 text-drupal dark:text-drupal-light">BNU STRASBOURG • 2020–Présent</span>
+              <a href="https://www.bnu.fr" target="_blank" rel="noopener" class="text-xs text-drupal hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="site_link">Site</span></a>
             </div>
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
+            <h3 data-i18n="p1_title" class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
               Bibliothèque Nationale et Universitaire de Strasbourg
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <p data-i18n="p1_desc" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Pilotage de la montée en version Drupal 11, refonte CKEditor 4 vers 5 et réécriture ES6/ESM du module <code>bnu-btgrid</code>. Diagnostic d'incidents critiques Apache Solr (mémoire Heap, facettes), gestion infra (<code>bnu@prod24</code>), SSH et Docker Solr.
             </p>
           </div>
@@ -328,16 +332,16 @@
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-purple-500/10 text-purple-600 dark:text-purple-400">SYGEFOR • 2025–2026</span>
-              <a href="https://mediadoc.univ-toulouse.fr" target="_blank" rel="noopener" class="text-xs text-purple-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Site</a>
+              <a href="https://mediadoc.univ-toulouse.fr" target="_blank" rel="noopener" class="text-xs text-purple-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="site_link">Site</span></a>
             </div>
             <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
               Université Toulouse — SYGEFOR
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <p data-i18n="p2_desc" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Direction de la migration complexe vers Drupal 11, résolution d'erreurs de troncature SQL sur <code>field_cout</code> et conversion dynamique en schéma <code>string_long</code>.
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
+          <div data-i18n="p2_foot" class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
             <i class="fa-solid fa-check text-drupal mr-1"></i> Migrate API • Ingénierie SQL
           </div>
         </article>
@@ -346,17 +350,17 @@
         <article class="spotlight-card reveal reveal-delay-2 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">ARCHITECTURE SDC • 2026</span>
-              <span class="text-xs text-slate-400"><i class="fa-solid fa-code"></i> En cours</span>
+              <span data-i18n="p3_tag" class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">ARCHITECTURE SDC • 2026</span>
+              <span data-i18n="p3_status" class="text-xs text-slate-400"><i class="fa-solid fa-code"></i> En cours</span>
             </div>
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
+            <h3 data-i18n="p3_title" class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
               Plateforme Photographique — Thème SDC
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <p data-i18n="p3_desc" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Création complète d'un thème Drupal 11 exploitant Single Directory Components (SDC) avec templates Twig modulaires (galeries, séries, collections), algorithme de tri multi-niveaux (<code>field_ordre</code>), pagination dynamique et préprocess PHP.
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
+          <div data-i18n="p3_foot" class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
             <i class="fa-solid fa-check text-drupal mr-1"></i> SDC • Twig Modulaire • PHP 8
           </div>
         </article>
@@ -365,17 +369,17 @@
         <article class="spotlight-card reveal p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-sky-500/10 text-sky-600 dark:text-sky-400">PSL • 2020–Présent</span>
-              <a href="https://www.psl.eu" target="_blank" rel="noopener" class="text-xs text-sky-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Site</a>
+              <span data-i18n="p4_tag" class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-sky-500/10 text-sky-600 dark:text-sky-400">PSL • 2020–Présent</span>
+              <a href="https://www.psl.eu" target="_blank" rel="noopener" class="text-xs text-sky-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="site_link">Site</span></a>
             </div>
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
+            <h3 data-i18n="p4_title" class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
               Université Paris Sciences & Lettres
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <p data-i18n="p4_desc" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Maintien en condition opérationnelle, administration du serveur de production (<code>psl15web</code>), déploiements continus, patchs de sécurité critiques et support technique dédié.
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
+          <div data-i18n="p4_foot" class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
             <i class="fa-solid fa-check text-drupal mr-1"></i> MCO • Admin Prod & Sécurité
           </div>
         </article>
@@ -384,17 +388,17 @@
         <article class="spotlight-card reveal reveal-delay-1 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400">AGROPARISTECH • 2022–Présent</span>
-              <a href="https://www.agroparistech.fr" target="_blank" rel="noopener" class="text-xs text-amber-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Site</a>
+              <span data-i18n="p5_tag" class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400">AGROPARISTECH • 2022–Présent</span>
+              <a href="https://www.agroparistech.fr" target="_blank" rel="noopener" class="text-xs text-amber-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="site_link">Site</span></a>
             </div>
             <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
               AgroParisTech
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <p data-i18n="p5_desc" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Résolution de conflits complexes d'autoloading (<code>ViewsConfigUpdater</code>), gestion des fuites mémoire et audit SSO SimpleSAMLphp (déduplication de comptes).
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
+          <div data-i18n="p5_foot" class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
             <i class="fa-solid fa-check text-drupal mr-1"></i> SSO SimpleSAMLphp • Performance
           </div>
         </article>
@@ -403,17 +407,17 @@
         <article class="spotlight-card reveal reveal-delay-2 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-rose-500/10 text-rose-600 dark:text-rose-400">VAL DE SEINE • 2024–Présent</span>
-              <a href="https://www.ileseguin-rivesdeseine.fr" target="_blank" rel="noopener" class="text-xs text-rose-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Site</a>
+              <span data-i18n="p6_tag" class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-rose-500/10 text-rose-600 dark:text-rose-400">VAL DE SEINE • 2024–Présent</span>
+              <a href="https://www.ileseguin-rivesdeseine.fr" target="_blank" rel="noopener" class="text-xs text-rose-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="site_link">Site</span></a>
             </div>
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
+            <h3 data-i18n="p6_title" class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
               SPL Val de Seine & Rives de Seine
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+            <p data-i18n="p6_desc" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
               Upgrade Drupal 11, thématisation avancée et gestion directe de la relation technique client pour l'aménagement Île Seguin–Rives de Seine.
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
+          <div data-i18n="p6_foot" class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
             <i class="fa-solid fa-check text-drupal mr-1"></i> Upgrade D11 • Relation Client
           </div>
         </article>
@@ -424,9 +428,9 @@
     <section id="clients" class="py-16 sm:py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/80 dark:border-slate-800/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="max-w-2xl mb-10 reveal">
-          <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Écosystème & Clients</span>
-          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Portefeuille de Références Publiques</h2>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+          <span data-i18n="cli_kicker" class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Écosystème & Clients</span>
+          <h2 data-i18n="cli_title" class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Portefeuille de Références Publiques</h2>
+          <p data-i18n="cli_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-2">
             Interlocutrice technique privilégiée garantissant la conduite globale des projets, du cadrage au MCO.
           </p>
         </div>
@@ -435,9 +439,9 @@
           <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
               <div class="w-10 h-10 rounded-xl bg-drupal/10 text-drupal dark:text-drupal-light flex items-center justify-center"><i class="fa-solid fa-map-location-dot"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Conseil Départemental de l'Aisne</h3>
+              <h3 data-i18n="c1_title" class="font-display font-bold text-sm text-slate-900 dark:text-white">Conseil Départemental de l'Aisne</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">TMA (2019–Présent), évolutions continues de Drupal 8 à Drupal 11 et résolution d'incidents de production • <a href="https://www.aisne.com" target="_blank" rel="noopener" class="text-drupal underline">aisne.com</a>.</p>
+            <p data-i18n="c1_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">TMA (2019–Présent), évolutions continues de Drupal 8 à Drupal 11 et résolution d'incidents de production • <a href="https://www.aisne.com" target="_blank" rel="noopener" class="text-drupal underline">aisne.com</a>.</p>
           </div>
 
           <div class="spotlight-card reveal reveal-delay-1 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
@@ -445,7 +449,7 @@
               <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center"><i class="fa-solid fa-graduation-cap"></i></div>
               <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">ENS Paris-Saclay, ENSAL & Univ. Artois</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Migrations complètes D7→D11, plugins Migrate custom, <code>workbench_moderation</code>, LDAP et API Tourinsoft (incl. Antilles Mémoires).</p>
+            <p data-i18n="c2_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Migrations complètes D7→D11, plugins Migrate custom, <code>workbench_moderation</code>, LDAP et API Tourinsoft (incl. Antilles Mémoires).</p>
           </div>
 
           <div class="spotlight-card reveal reveal-delay-2 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
@@ -453,78 +457,134 @@
               <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center"><i class="fa-solid fa-hospital"></i></div>
               <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">GHT Nièvre</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Groupement Hospitalier de Territoire de la Nièvre • <a href="https://www.ghtnievre.fr/fr" target="_blank" rel="noopener" class="text-emerald-600 underline">ghtnievre.fr</a>.</p>
+            <p data-i18n="c3_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Groupement Hospitalier de Territoire de la Nièvre • <a href="https://www.ghtnievre.fr/fr" target="_blank" rel="noopener" class="text-emerald-600 underline">ghtnievre.fr</a>.</p>
           </div>
 
           <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
               <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center"><i class="fa-solid fa-network-wired"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Nièvre Numérique</h3>
+              <h3 data-i18n="c4_title" class="font-display font-bold text-sm text-slate-900 dark:text-white">Nièvre Numérique</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Portail d'aménagement numérique départemental • <a href="https://www.nievrenumerique.com/" target="_blank" rel="noopener" class="text-purple-600 underline">nievrenumerique.com</a>.</p>
+            <p data-i18n="c4_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Portail d'aménagement numérique départemental • <a href="https://www.nievrenumerique.com/" target="_blank" rel="noopener" class="text-purple-600 underline">nievrenumerique.com</a>.</p>
           </div>
 
           <div class="spotlight-card reveal reveal-delay-1 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
               <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center"><i class="fa-solid fa-building-columns"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Conseil Départemental Tarn-et-Garonne</h3>
+              <h3 data-i18n="c5_title" class="font-display font-bold text-sm text-slate-900 dark:text-white">Conseil Départemental Tarn-et-Garonne</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Portail institutionnel départemental • <a href="https://www.tarnetgaronne.fr/" target="_blank" rel="noopener" class="text-amber-600 underline">tarnetgaronne.fr</a>.</p>
+            <p data-i18n="c5_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Portail institutionnel départemental • <a href="https://www.tarnetgaronne.fr/" target="_blank" rel="noopener" class="text-amber-600 underline">tarnetgaronne.fr</a>.</p>
           </div>
 
           <div class="spotlight-card reveal reveal-delay-2 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
               <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center"><i class="fa-solid fa-gears"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Expertise Transverse & DevOps</h3>
+              <h3 data-i18n="c6_title" class="font-display font-bold text-sm text-slate-900 dark:text-white">Expertise Transverse & DevOps</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">DDEV / Docker Compose (OpenSSL/Node, inotify, ddev-router), icônes CKEditor 5, Antibot, OAuth Mailchimp et tuning Memcache.</p>
+            <p data-i18n="c6_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">DDEV / Docker Compose (OpenSSL/Node, inotify, ddev-router), icônes CKEditor 5, Antibot, OAuth Mailchimp et tuning Memcache.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PARCOURS PROFESSIONNEL & CERTIFICATIONS -->
-    <section id="parcours" class="py-16 sm:py-24 max-w-4xl mx-auto px-4 sm:px-6">
-      <div class="mb-12 reveal">
-        <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Expérience, Diplômes & Certifications</span>
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Parcours Professionnel</h2>
+    <!-- CV COMPLET INTÉGRÉ SUR LA PAGE -->
+    <section id="cv-complet" class="py-16 sm:py-24 max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 reveal">
+        <div>
+          <span data-i18n="cvsec_kicker" class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Curriculum Vitae Détaillé</span>
+          <h2 data-i18n="cvsec_title" class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">CV — Yosra Rouissi</h2>
+        </div>
+        <button onclick="openCVModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-drupal hover:bg-drupal-dark text-white text-xs sm:text-sm font-semibold shadow-sm transition-all self-start sm:self-auto">
+          <i class="fa-solid fa-print"></i> <span data-i18n="cvsec_print_btn">Version A4 / Imprimer PDF</span>
+        </button>
       </div>
 
-      <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 space-y-10">
-        <div class="relative pl-8 reveal">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-drupal ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Développeuse Drupal Senior, Tech Lead & Référente TMA</h3>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-drupal/10 text-drupal dark:text-drupal-light">Avril 2018 — Présent</span>
+      <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-8 reveal">
+        <!-- En-tête CV -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-200 dark:border-slate-800">
+          <div>
+            <h3 class="font-display font-extrabold text-2xl text-slate-900 dark:text-white">YOSRA ROUISSI</h3>
+            <p data-i18n="cv_role" class="font-semibold text-drupal dark:text-drupal-light text-sm sm:text-base mt-0.5">Développeuse Drupal Senior | Tech Lead, Référente TMA & Architecture SDC</p>
+            <p data-i18n="cv_meta_full" class="text-xs text-slate-500 dark:text-slate-400 mt-1.5">Tunis, Tunisie • Date de naissance : 05/10/1992 • Situation familiale : Mariée</p>
           </div>
-          <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3">Intuitiv Interactive (La Marsa, Tunisie)</p>
-          <ul class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-1.5 list-disc list-inside">
-            <li>Conception, architecture technique, Tierce Maintenance Applicative (TMA), support applicatif N2/N3 et administration système d'un portefeuille de plateformes web institutionnelles (BNU, SYGEFOR, PSL, SPL Val de Seine, AgroParisTech, CD Aisne, GHT Nièvre, Nièvre Numérique, Tarn-et-Garonne).</li>
-            <li>Pilotage des migrations de données complexes D7→D11 et thématisation moderne Single Directory Components (SDC).</li>
-            <li>Administration d'infrastructures de production (Linux, Docker, Apache Solr, Memcache) et déploiements SSH automatisés.</li>
-          </ul>
+          <div class="text-xs text-slate-600 dark:text-slate-300 space-y-1 md:text-right font-mono">
+            <div>Rouissi.yosra@gmail.com</div>
+            <div>+216 50 735 873</div>
+            <div>linkedin.com/in/yosra-rouissi</div>
+          </div>
         </div>
 
-        <div class="relative pl-8 reveal">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-sky-500 ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Certifications Techniques — GTEC</h3>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-500/10 text-sky-700 dark:text-sky-300">2017</span>
-          </div>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-            <strong>Certification Intégration Web</strong> (PHP5, JS, HTML5, CSS3) & <strong>Académie Cisco CCNA</strong> (Modules 1 à 4) — GTEC.
+        <!-- Profil -->
+        <div>
+          <h4 data-i18n="cv_sec_prof" class="font-display font-bold text-xs uppercase tracking-wider text-drupal dark:text-drupal-light mb-2">Profil Professionnel</h4>
+          <p data-i18n="cv_prof_text" class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+            Développeuse Drupal Senior et Tech Lead avec 8 ans d'expérience (dont 4 ans en tant que Référente TMA et support applicatif N2/N3) dans le développement, l'architecture et le maintien en condition opérationnelle d'écosystèmes Drupal (versions 7 à 11) pour de grands établissements publics et universitaires français. Spécialiste du développement backend complexe, des migrations de données à fort volume, de la thématisation moderne (SDC, Twig) et de l'optimisation d'infrastructure serveur (Docker, DDEV, Solr). Interlocutrice technique privilégiée garantissant la conduite globale des projets, du cadrage au MCO.
           </p>
         </div>
 
-        <div class="relative pl-8 reveal">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Master Professionnel en Ingénierie des Systèmes d'Information</h3>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">2014 — 2016</span>
-          </div>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
-            <strong>ENICarthage</strong> • Précédé d'une <strong>Licence Appliquée en Administration des Réseaux & Services</strong> — ENICarthage (2011 – 2014).
+        <!-- Compétences -->
+        <div>
+          <h4 data-i18n="cv_sec_skills" class="font-display font-bold text-xs uppercase tracking-wider text-drupal dark:text-drupal-light mb-2">Compétences Techniques</h4>
+          <p data-i18n="cv_skills_body" class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed space-y-1">
+            <strong>CMS & Frameworks :</strong> Drupal 7, 8, 9, 10, 11 (Core, API, Drush).<br>
+            <strong>Langages :</strong> PHP 8.x, JavaScript (ES6+), Twig, SQL, Python.<br>
+            <strong>Frontend & Thématisation :</strong> Single Directory Components (SDC), Twig, BEM, Storybook, Swiper JS, CSS3/SASS.<br>
+            <strong>Ingénierie de Données :</strong> Migrate API, Custom Source Plugins, scripts SQL.<br>
+            <strong>DevOps & Serveurs :</strong> Docker, DDEV, Apache Solr, Nginx/Apache, Linux, déploiements SSH.<br>
+            <strong>Bases de Données & Outils :</strong> MySQL, MariaDB, Git/GitLab, Redmine, Jira, PHPStorm.
           </p>
+        </div>
+
+        <!-- Expérience -->
+        <div class="space-y-6">
+          <h4 data-i18n="cv_sec_exp" class="font-display font-bold text-xs uppercase tracking-wider text-drupal dark:text-drupal-light">Expérience Professionnelle</h4>
+
+          <div class="relative border-l-2 border-drupal pl-5 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div data-i18n="cv_exp1_role" class="font-bold text-sm sm:text-base text-slate-900 dark:text-white">Développeuse Drupal Senior, Tech Lead & Référente TMA — Intuitiv Interactive (La Marsa)</div>
+              <span data-i18n="exp1_date" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-drupal/10 text-drupal dark:text-drupal-light">Avril 2018 — Présent</span>
+            </div>
+            <p data-i18n="cv_exp1_body" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong>BNU Strasbourg (www.bnu.fr) | 2020–Présent :</strong> Montée en version Drupal 11, CKEditor 4 vers 5, réécriture ES6/ESM de <code>bnu-btgrid</code>, diagnostic Apache Solr (Heap, facettes), gestion infra (<code>bnu@prod24</code>), SSH et Docker Solr.<br>
+              <strong>Université Toulouse - SYGEFOR (mediadoc.univ-toulouse.fr) | 2025–2026 :</strong> Migration complexe vers Drupal 11, résolution d'erreurs de troncature SQL sur <code>field_cout</code> et conversion en schéma <code>string_long</code>.<br>
+              <strong>PSL (www.psl.eu) | 2020–Présent :</strong> MCO, serveur <code>psl15web</code>, déploiements continus, patchs sécurité.<br>
+              <strong>SPL Val de Seine (www.ileseguin-rivesdeseine.fr) | 2024–Présent :</strong> Upgrade Drupal 11, thématisation avancée et relation client.<br>
+              <strong>AgroParisTech (www.agroparistech.fr) | 2022–Présent :</strong> Conflits d'autoloading (<code>ViewsConfigUpdater</code>), fuites mémoire, audit SSO SimpleSAMLphp.<br>
+              <strong>Conseil Départemental de l'Aisne (www.aisne.com) | 2019–Présent :</strong> TMA, évolutions Drupal 8 à 11.<br>
+              <strong>Plateforme Photographique (2026) :</strong> Thème Drupal 11 SDC, Twig modulaire, tri multi-niveaux (<code>field_ordre</code>), pagination dynamique et préprocess PHP.<br>
+              <strong>Autres références publiques :</strong> ENS Paris-Saclay, ENSAL Lyon, Univ. d'Artois, Antilles Mémoires, GHT Nièvre (ghtnievre.fr), Nièvre Numérique (nievrenumerique.com), Tarn-et-Garonne (tarnetgaronne.fr).
+            </p>
+          </div>
+
+          <div class="relative border-l-2 border-slate-300 dark:border-slate-700 pl-5 space-y-1">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div data-i18n="cv_exp2_role" class="font-bold text-sm sm:text-base text-slate-900 dark:text-white">Développeuse Logiciel — Renaud Consulting</div>
+              <span data-i18n="cv_exp2_date" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Nov 2017 – Fév 2018</span>
+            </div>
+            <p data-i18n="cv_exp2_body" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Développement de modules clés pour une plateforme de vidéo à la demande (VOD) : traitement de données XML, scripts Python et logique backend PHP.
+            </p>
+          </div>
+        </div>
+
+        <!-- Formation, Certifications, Langues & Centres d'intérêt -->
+        <div class="grid md:grid-cols-2 gap-6 pt-4 border-t border-slate-200 dark:border-slate-800">
+          <div>
+            <h4 data-i18n="cv_sec_edu" class="font-display font-bold text-xs uppercase tracking-wider text-drupal dark:text-drupal-light mb-2">Formation & Certifications</h4>
+            <p data-i18n="cv_edu_body" class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              <strong>Master Professionnel en Ingénierie des Systèmes d'Information</strong> — ENICarthage (2014–2016)<br>
+              <strong>Licence Appliquée en Administration des Réseaux & Services</strong> — ENICarthage (2011–2014)<br>
+              <strong>Certification Intégration Web</strong> (PHP5, JS, HTML5, CSS3) — GTEC (2017)<br>
+              <strong>Académie Cisco CCNA</strong> (Modules 1 à 4) — GTEC (2017)
+            </p>
+          </div>
+          <div>
+            <h4 data-i18n="cv_sec_lang" class="font-display font-bold text-xs uppercase tracking-wider text-drupal dark:text-drupal-light mb-2">Langues & Centres d'Intérêt</h4>
+            <p data-i18n="cv_lang_body" class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              <strong>Langues :</strong> Français (Courant) | Anglais (Intermédiaire / Technique) | Arabe (Maternelle)<br>
+              <strong>Centres d'intérêt :</strong> Chant choral, voyages, kayak de mer, sport
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -533,13 +593,13 @@
     <section id="contact" class="py-16 sm:py-24 bg-slate-900 text-white">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
         <div class="grid md:grid-cols-12 gap-10 items-start">
-          
+
           <div class="md:col-span-5 space-y-5 reveal">
-            <span class="text-xs font-bold uppercase tracking-wider text-drupal-light">Contact Direct</span>
-            <h2 class="font-display font-bold text-2xl sm:text-3xl leading-tight">
+            <span data-i18n="cnt_kicker" class="text-xs font-bold uppercase tracking-wider text-drupal-light">Contact Direct</span>
+            <h2 data-i18n="cnt_title" class="font-display font-bold text-2xl sm:text-3xl leading-tight">
               Discutons de vos projets ou opportunités Drupal
             </h2>
-            <p class="text-sm text-slate-300 leading-relaxed">
+            <p data-i18n="cnt_desc" class="text-sm text-slate-300 leading-relaxed">
               Basée à <strong>Tunis, Tunisie</strong>, disponible pour des postes de Tech Lead Drupal, Référente TMA ou missions en remote / hybride.
             </p>
 
@@ -563,17 +623,17 @@
             <form id="contact-form" onsubmit="handleContactSubmit(event)" class="p-6 sm:p-8 rounded-2xl bg-slate-800/70 border border-slate-700/80 space-y-4">
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Nom / Entreprise</label>
-                  <input type="text" name="name" required placeholder="Votre nom" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light">
+                  <label data-i18n="f_name" class="block text-xs font-semibold text-slate-300 mb-1.5">Nom / Entreprise</label>
+                  <input type="text" name="name" required placeholder="Votre nom / Company" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light">
                 </div>
                 <div>
-                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Email professionnel</label>
+                  <label data-i18n="f_email" class="block text-xs font-semibold text-slate-300 mb-1.5">Email professionnel</label>
                   <input type="email" name="email" required placeholder="vous@entreprise.fr" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light">
                 </div>
               </div>
 
               <div>
-                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Objet</label>
+                <label data-i18n="f_subj" class="block text-xs font-semibold text-slate-300 mb-1.5">Objet</label>
                 <select name="subject" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light">
                   <option value="Opportunité Tech Lead / Référente TMA Drupal">Opportunité Tech Lead / Référente TMA Drupal</option>
                   <option value="Mission Architecture SDC & Migration Drupal">Mission Architecture SDC & Migration Drupal</option>
@@ -582,13 +642,13 @@
               </div>
 
               <div>
-                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Message</label>
+                <label data-i18n="f_msg" class="block text-xs font-semibold text-slate-300 mb-1.5">Message</label>
                 <textarea name="message" rows="4" required placeholder="Bonjour Yosra..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light"></textarea>
               </div>
 
               <button type="submit" class="w-full py-3 rounded-xl bg-drupal hover:bg-drupal-light text-white font-semibold text-sm transition-all flex items-center justify-center gap-2 shadow-lg">
                 <i class="fa-solid fa-paper-plane"></i>
-                <span>Envoyer le message</span>
+                <span data-i18n="f_send">Envoyer le message</span>
               </button>
             </form>
           </div>
@@ -602,9 +662,9 @@
   <!-- Footer -->
   <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-900 text-xs">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>© 2026 Yosra Rouissi — Développeuse Drupal Senior | Tech Lead, Référente TMA & Architecture SDC.</p>
+      <p data-i18n="footer_copy">© 2026 Yosra Rouissi — Développeuse Drupal Senior | Tech Lead, Référente TMA & Architecture SDC.</p>
       <div class="flex items-center gap-4">
-        <button onclick="openCVModal()" class="hover:text-white transition-colors">Aperçu CV officiel A4</button>
+        <button onclick="openCVModal()" data-i18n="footer_cv" class="hover:text-white transition-colors">Aperçu CV officiel A4</button>
       </div>
     </div>
   </footer>
@@ -613,10 +673,10 @@
   <div id="cv-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white text-slate-900 rounded-2xl max-w-3xl w-full max-h-[92vh] overflow-y-auto shadow-2xl">
       <div class="no-print sticky top-0 bg-slate-100 px-6 py-3.5 border-b border-slate-200 flex items-center justify-between z-10">
-        <span class="text-xs font-bold text-slate-700">CV Officiel Yosra Rouissi (Format A4)</span>
+        <span data-i18n="modal_header" class="text-xs font-bold text-slate-700">CV Officiel Yosra Rouissi (Format A4)</span>
         <div class="flex items-center gap-2">
           <button onclick="window.print()" class="px-4 py-1.5 rounded-lg bg-drupal text-white text-xs font-semibold hover:bg-drupal-dark">
-            <i class="fa-solid fa-print mr-1.5"></i> Imprimer / Enregistrer PDF
+            <i class="fa-solid fa-print mr-1.5"></i> <span data-i18n="modal_print">Imprimer / Enregistrer PDF</span>
           </button>
           <button onclick="closeCVModal()" class="w-8 h-8 rounded-lg bg-slate-200 text-slate-700 flex items-center justify-center hover:bg-slate-300">
             <i class="fa-solid fa-xmark"></i>
@@ -628,8 +688,8 @@
         <div class="border-b-2 border-drupal pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <h1 class="font-display font-extrabold text-2xl text-slate-900">YOSRA ROUISSI</h1>
-            <p class="font-semibold text-drupal text-base">Développeuse Drupal Senior | Tech Lead, Référente TMA & Architecture SDC</p>
-            <p class="text-xs text-slate-500 mt-1">Tunis, Tunisie • Date de naissance : 05/10/1992 • Situation familiale : Mariée</p>
+            <p data-i18n="cv_role" class="font-semibold text-drupal text-base">Développeuse Drupal Senior | Tech Lead, Référente TMA & Architecture SDC</p>
+            <p data-i18n="cv_meta_full" class="text-xs text-slate-500 mt-1">Tunis, Tunisie • Date de naissance : 05/10/1992 • Situation familiale : Mariée</p>
           </div>
           <div class="text-xs text-slate-600 space-y-1 sm:text-right">
             <div>Rouissi.yosra@gmail.com</div>
@@ -639,32 +699,15 @@
         </div>
 
         <div>
-          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1.5">Profil Professionnel</h2>
-          <p class="text-xs text-slate-700 leading-relaxed">
+          <h2 data-i18n="cv_sec_prof" class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1.5">Profil Professionnel</h2>
+          <p data-i18n="cv_prof_text" class="text-xs text-slate-700 leading-relaxed">
             Développeuse Drupal Senior et Tech Lead avec 8 ans d'expérience (dont 4 ans en tant que Référente TMA et support applicatif N2/N3) dans le développement, l'architecture et le maintien en condition opérationnelle d'écosystèmes Drupal (versions 7 à 11) pour de grands établissements publics et universitaires français. Spécialiste du développement backend complexe, des migrations de données à fort volume, de la thématisation moderne (SDC, Twig) et de l'optimisation d'infrastructure serveur (Docker, DDEV, Solr). Interlocutrice technique privilégiée garantissant la conduite globale des projets, du cadrage au MCO.
           </p>
         </div>
 
         <div>
-          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1.5">Expérience Professionnelle</h2>
-          <div class="space-y-2 text-xs text-slate-700 leading-relaxed">
-            <div class="font-bold text-slate-900">Développeuse Drupal Senior, Tech Lead & Référente TMA — Intuitiv Interactive (La Marsa) | Avril 2018 – Présent</div>
-            <p>
-              <strong>BNU Strasbourg (www.bnu.fr) | 2020–Présent :</strong> Montée en version Drupal 11, CKEditor 4 vers 5, réécriture ES6/ESM de <code>bnu-btgrid</code>, diagnostic Apache Solr (Heap, facettes), gestion infra (<code>bnu@prod24</code>), SSH et Docker Solr.<br>
-              <strong>Université Toulouse - SYGEFOR (mediadoc.univ-toulouse.fr) | 2025–2026 :</strong> Migration complexe vers Drupal 11, résolution d'erreurs de troncature SQL sur <code>field_cout</code> et conversion en schéma <code>string_long</code>.<br>
-              <strong>PSL (www.psl.eu) | 2020–Présent :</strong> MCO, serveur <code>psl15web</code>, déploiements continus, patchs sécurité.<br>
-              <strong>SPL Val de Seine (www.ileseguin-rivesdeseine.fr) | 2024–Présent :</strong> Upgrade Drupal 11, thématisation avancée et relation client.<br>
-              <strong>AgroParisTech (www.agroparistech.fr) | 2022–Présent :</strong> Conflits d'autoloading (<code>ViewsConfigUpdater</code>), fuites mémoire, audit SSO SimpleSAMLphp.<br>
-              <strong>Conseil Départemental de l'Aisne (www.aisne.com) | 2019–Présent :</strong> TMA, évolutions Drupal 8 à 11.<br>
-              <strong>Plateforme Photographique (2026) :</strong> Thème Drupal 11 SDC, Twig modulaire, tri multi-niveaux (<code>field_ordre</code>), pagination dynamique et préprocess PHP.<br>
-              <strong>Autres références publiques :</strong> ENS Paris-Saclay, ENSAL Lyon, Univ. d'Artois, Antilles Mémoires, GHT Nièvre (ghtnievre.fr), Nièvre Numérique (nievrenumerique.com), Tarn-et-Garonne (tarnetgaronne.fr).
-            </p>
-          </div>
-        </div>
-
-        <div>
-          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1.5">Compétences Techniques</h2>
-          <p class="text-xs text-slate-700 leading-relaxed">
+          <h2 data-i18n="cv_sec_skills" class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1.5">Compétences Techniques</h2>
+          <p data-i18n="cv_skills_body" class="text-xs text-slate-700 leading-relaxed">
             <strong>CMS & Frameworks :</strong> Drupal 7, 8, 9, 10, 11 (Core, API, Drush).<br>
             <strong>Langages :</strong> PHP 8.x, JavaScript (ES6+), Twig, SQL, Python.<br>
             <strong>Frontend & Thématisation :</strong> Single Directory Components (SDC), Twig, BEM, Storybook, Swiper JS, CSS3/SASS.<br>
@@ -674,10 +717,35 @@
           </p>
         </div>
 
+        <div>
+          <h2 data-i18n="cv_sec_exp" class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1.5">Expérience Professionnelle</h2>
+          <div class="space-y-3 text-xs text-slate-700 leading-relaxed">
+            <div>
+              <div data-i18n="cv_exp1_role" class="font-bold text-slate-900">Développeuse Drupal Senior, Tech Lead & Référente TMA — Intuitiv Interactive (La Marsa) | Avril 2018 – Présent</div>
+              <p data-i18n="cv_exp1_body" class="mt-1">
+                <strong>BNU Strasbourg (www.bnu.fr) | 2020–Présent :</strong> Montée en version Drupal 11, CKEditor 4 vers 5, réécriture ES6/ESM de <code>bnu-btgrid</code>, diagnostic Apache Solr (Heap, facettes), gestion infra (<code>bnu@prod24</code>), SSH et Docker Solr.<br>
+                <strong>Université Toulouse - SYGEFOR (mediadoc.univ-toulouse.fr) | 2025–2026 :</strong> Migration complexe vers Drupal 11, résolution d'erreurs de troncature SQL sur <code>field_cout</code> et conversion en schéma <code>string_long</code>.<br>
+                <strong>PSL (www.psl.eu) | 2020–Présent :</strong> MCO, serveur <code>psl15web</code>, déploiements continus, patchs sécurité.<br>
+                <strong>SPL Val de Seine (www.ileseguin-rivesdeseine.fr) | 2024–Présent :</strong> Upgrade Drupal 11, thématisation avancée et relation client.<br>
+                <strong>AgroParisTech (www.agroparistech.fr) | 2022–Présent :</strong> Conflits d'autoloading (<code>ViewsConfigUpdater</code>), fuites mémoire, audit SSO SimpleSAMLphp.<br>
+                <strong>Conseil Départemental de l'Aisne (www.aisne.com) | 2019–Présent :</strong> TMA, évolutions Drupal 8 à 11.<br>
+                <strong>Plateforme Photographique (2026) :</strong> Thème Drupal 11 SDC, Twig modulaire, tri multi-niveaux (<code>field_ordre</code>), pagination dynamique et préprocess PHP.<br>
+                <strong>Autres références publiques :</strong> ENS Paris-Saclay, ENSAL Lyon, Univ. d'Artois, Antilles Mémoires, GHT Nièvre (ghtnievre.fr), Nièvre Numérique (nievrenumerique.com), Tarn-et-Garonne (tarnetgaronne.fr).
+              </p>
+            </div>
+            <div>
+              <div data-i18n="cv_exp2_role_modal" class="font-bold text-slate-900">Développeuse Logiciel — Renaud Consulting | Nov 2017 – Fév 2018</div>
+              <p data-i18n="cv_exp2_body" class="mt-0.5">
+                Développement de modules clés pour une plateforme de vidéo à la demande (VOD) : traitement de données XML, scripts Python et logique backend PHP.
+              </p>
+            </div>
+          </div>
+        </div>
+
         <div class="grid sm:grid-cols-2 gap-4">
           <div>
-            <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1">Formation & Certifications</h2>
-            <p class="text-xs text-slate-700 leading-relaxed">
+            <h2 data-i18n="cv_sec_edu" class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1">Formation & Certifications</h2>
+            <p data-i18n="cv_edu_body" class="text-xs text-slate-700 leading-relaxed">
               <strong>Master Professionnel en Ingénierie des Systèmes d'Information</strong> — ENICarthage (2014–2016)<br>
               <strong>Licence Appliquée en Administration des Réseaux & Services</strong> — ENICarthage (2011–2014)<br>
               <strong>Certification Intégration Web</strong> (PHP5, JS, HTML5, CSS3) — GTEC (2017)<br>
@@ -685,8 +753,8 @@
             </p>
           </div>
           <div>
-            <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1">Langues & Centres d'Intérêt</h2>
-            <p class="text-xs text-slate-700 leading-relaxed">
+            <h2 data-i18n="cv_sec_lang" class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1">Langues & Centres d'Intérêt</h2>
+            <p data-i18n="cv_lang_body" class="text-xs text-slate-700 leading-relaxed">
               <strong>Langues :</strong> Français (Courant) | Anglais (Intermédiaire / Technique) | Arabe (Maternelle)<br>
               <strong>Centres d'intérêt :</strong> Chant choral, voyages, kayak de mer, sport
             </p>
@@ -697,6 +765,161 @@
   </div>
 
   <script>
+    const i18n = {
+      fr: {
+        nav_role: "Tech Lead Drupal & Référente TMA",
+        nav_skills: "Compétences", nav_projects: "Réalisations", nav_clients: "Références", nav_cv_sec: "CV Complet", nav_contact: "Contact",
+        cv_btn: "CV PDF / A4", cta_cv_pdf: "Voir / Imprimer le CV",
+        hero_badge: "Tech Lead • Référente TMA & Architecture SDC • Remote / Hybride",
+        hero_title: 'Développeuse <span class="text-transparent bg-clip-text bg-gradient-to-r from-drupal to-drupal-light">Drupal Senior</span> & Tech Lead',
+        hero_desc: '<strong>8 ans d\'expérience</strong> (dont <strong>4 ans en tant que Référente TMA et support N2/N3</strong>) dans l\'architecture et le MCO d\'écosystèmes <strong>Drupal 7 à 11</strong> pour de grands établissements publics et universitaires français. Spécialiste backend complexe, migrations à fort volume, thématisation <strong>SDC / Twig</strong> et DevOps (Docker, DDEV, Solr).',
+        cta_contact: "Me contacter",
+        stat_exp: "Ans d'expérience Drupal", stat_yrs_suffix: "&nbsp;ans", stat_tma: "Référente TMA & N2/N3", stat_mig: "Migrations Maîtrisées",
+        term_hint: "Cliquez sur une commande pour simuler un diagnostic :",
+        term_ready: "✨ Cadrage, architecture SDC, migrations & MCO prêts !",
+        skills_kicker: "Expertise & Stack Technique", skills_title: "Domaines de Maîtrise",
+        filter_all: "Tout voir", filter_drupal: "Drupal 7 à 11", filter_frontend: "SDC & Twig", filter_data: "Migrations & SQL", filter_devops: "DevOps, Solr & Outils",
+        sk1_title: "CMS & Frameworks", sk1_desc: "Drupal 7, 8, 9, 10, 11 (Core, API, Drush), CKEditor 5, SimpleSAMLphp, LDAP, Webforms Antibot et support N2/N3.",
+        sk2_title: "Frontend & Thématisation", sk2_desc: "Architecture Single Directory Components (SDC), Twig modulaire, BEM, Storybook, Swiper JS, CSS3/SASS et ES6/ESM.",
+        sk3_title: "Ingénierie de Données", sk3_desc: "Migrate API, Custom Source Plugins, scripts SQL, MySQL, MariaDB, résolution de troncatures et API Tourinsoft / Mailchimp.",
+        sk4_title: "DevOps, Serveurs & Outils", sk4_desc: "Docker, DDEV, Apache Solr (Heap & facettes), Nginx/Apache, Linux, SSH, Memcache, Git/GitLab, Redmine, Jira, PHPStorm.",
+        proj_kicker: "Réalisations Clés", proj_title: "Projets & Architectures Institutionnelles", proj_desc: "Conception, architecture technique, TMA N2/N3 et administration système de plateformes à fort trafic.",
+        site_link: "Site",
+        p1_tag: "BNU STRASBOURG • 2020–Présent", p1_title: "Bibliothèque Nationale et Universitaire de Strasbourg",
+        p1_desc: "Pilotage de la montée en version Drupal 11, refonte CKEditor 4 vers 5 et réécriture ES6/ESM du module <code>bnu-btgrid</code>. Diagnostic d'incidents critiques Apache Solr (mémoire Heap, facettes), gestion infra (<code>bnu@prod24</code>), SSH et Docker Solr.",
+        p2_desc: "Direction de la migration complexe vers Drupal 11, résolution d'erreurs de troncature SQL sur <code>field_cout</code> et conversion dynamique en schéma <code>string_long</code>.",
+        p2_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> Migrate API • Ingénierie SQL',
+        p3_tag: "ARCHITECTURE SDC • 2026", p3_status: '<i class="fa-solid fa-code"></i> En cours', p3_title: "Plateforme Photographique — Thème SDC",
+        p3_desc: "Création complète d'un thème Drupal 11 exploitant Single Directory Components (SDC) avec templates Twig modulaires (galeries, séries, collections), algorithme de tri multi-niveaux (<code>field_ordre</code>), pagination dynamique et préprocess PHP.",
+        p3_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> SDC • Twig Modulaire • PHP 8',
+        p4_tag: "PSL • 2020–Présent", p4_title: "Université Paris Sciences & Lettres",
+        p4_desc: "Maintien en condition opérationnelle, administration du serveur de production (<code>psl15web</code>), déploiements continus, patchs de sécurité critiques et support technique dédié.",
+        p4_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> MCO • Admin Prod & Sécurité',
+        p5_tag: "AGROPARISTECH • 2022–Présent",
+        p5_desc: "Résolution de conflits complexes d'autoloading (<code>ViewsConfigUpdater</code>), gestion des fuites mémoire et audit SSO SimpleSAMLphp (déduplication de comptes).",
+        p5_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> SSO SimpleSAMLphp • Performance',
+        p6_tag: "VAL DE SEINE • 2024–Présent", p6_title: "SPL Val de Seine & Rives de Seine",
+        p6_desc: "Upgrade Drupal 11, thématisation avancée et gestion directe de la relation technique client pour l'aménagement Île Seguin–Rives de Seine.",
+        p6_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> Upgrade D11 • Relation Client',
+        cli_kicker: "Écosystème & Clients", cli_title: "Portefeuille de Références Publiques", cli_desc: "Interlocutrice technique privilégiée garantissant la conduite globale des projets, du cadrage au MCO.",
+        c1_title: "Conseil Départemental de l'Aisne", c1_desc: 'TMA (2019–Présent), évolutions continues de Drupal 8 à Drupal 11 et résolution d\'incidents de production • <a href="https://www.aisne.com" target="_blank" rel="noopener" class="text-drupal underline">aisne.com</a>.',
+        c2_desc: "Migrations complètes D7→D11, plugins Migrate custom, <code>workbench_moderation</code>, LDAP et API Tourinsoft (incl. Antilles Mémoires).",
+        c3_desc: 'Groupement Hospitalier de Territoire de la Nièvre • <a href="https://www.ghtnievre.fr/fr" target="_blank" rel="noopener" class="text-emerald-600 underline">ghtnievre.fr</a>.',
+        c4_title: "Nièvre Numérique", c4_desc: 'Portail d\'aménagement numérique départemental • <a href="https://www.nievrenumerique.com/" target="_blank" rel="noopener" class="text-purple-600 underline">nievrenumerique.com</a>.',
+        c5_title: "Conseil Départemental Tarn-et-Garonne", c5_desc: 'Portail institutionnel départemental • <a href="https://www.tarnetgaronne.fr/" target="_blank" rel="noopener" class="text-amber-600 underline">tarnetgaronne.fr</a>.',
+        c6_title: "Expertise Transverse & DevOps", c6_desc: "DDEV / Docker Compose (OpenSSL/Node, inotify, ddev-router), icônes CKEditor 5, Antibot, OAuth Mailchimp et tuning Memcache.",
+        cvsec_kicker: "Curriculum Vitae Détaillé", cvsec_title: "CV — Yosra Rouissi", cvsec_print_btn: "Version A4 / Imprimer PDF",
+        exp1_date: "Avril 2018 — Présent",
+        cv_exp2_role: "Développeuse Logiciel — Renaud Consulting", cv_exp2_role_modal: "Développeuse Logiciel — Renaud Consulting | Nov 2017 – Fév 2018",
+        cv_exp2_date: "Nov 2017 – Fév 2018",
+        cv_exp2_body: "Développement de modules clés pour une plateforme de vidéo à la demande (VOD) : traitement de données XML, scripts Python et logique backend PHP.",
+        cnt_kicker: "Contact Direct", cnt_title: "Discutons de vos projets ou opportunités Drupal",
+        cnt_desc: "Basée à <strong>Tunis, Tunisie</strong>, disponible pour des postes de Tech Lead Drupal, Référente TMA ou missions en remote / hybride.",
+        f_name: "Nom / Entreprise", f_email: "Email professionnel", f_subj: "Objet", f_msg: "Message", f_send: "Envoyer le message",
+        footer_copy: "© 2026 Yosra Rouissi — Développeuse Drupal Senior | Tech Lead, Référente TMA & Architecture SDC.",
+        footer_cv: "Aperçu CV officiel A4", modal_header: "CV Officiel Yosra Rouissi (Format A4)", modal_print: "Imprimer / Enregistrer PDF",
+        cv_role: "Développeuse Drupal Senior | Tech Lead, Référente TMA & Architecture SDC",
+        cv_meta_full: "Tunis, Tunisie • Date de naissance : 05/10/1992 • Situation familiale : Mariée",
+        cv_sec_prof: "Profil Professionnel",
+        cv_prof_text: "Développeuse Drupal Senior et Tech Lead avec 8 ans d'expérience (dont 4 ans en tant que Référente TMA et support applicatif N2/N3) dans le développement, l'architecture et le maintien en condition opérationnelle d'écosystèmes Drupal (versions 7 à 11) pour de grands établissements publics et universitaires français. Spécialiste du développement backend complexe, des migrations de données à fort volume, de la thématisation moderne (SDC, Twig) et de l'optimisation d'infrastructure serveur (Docker, DDEV, Solr). Interlocutrice technique privilégiée garantissant la conduite globale des projets, du cadrage au MCO.",
+        cv_sec_exp: "Expérience Professionnelle",
+        cv_exp1_role: "Développeuse Drupal Senior, Tech Lead & Référente TMA — Intuitiv Interactive (La Marsa)",
+        cv_exp1_body: '<strong>BNU Strasbourg (www.bnu.fr) | 2020–Présent :</strong> Montée en version Drupal 11, CKEditor 4 vers 5, réécriture ES6/ESM de <code>bnu-btgrid</code>, diagnostic Apache Solr (Heap, facettes), gestion infra (<code>bnu@prod24</code>), SSH et Docker Solr.<br><strong>Université Toulouse - SYGEFOR (mediadoc.univ-toulouse.fr) | 2025–2026 :</strong> Migration complexe vers Drupal 11, résolution d\'erreurs de troncature SQL sur <code>field_cout</code> et conversion en schéma <code>string_long</code>.<br><strong>PSL (www.psl.eu) | 2020–Présent :</strong> MCO, serveur <code>psl15web</code>, déploiements continus, patchs sécurité.<br><strong>SPL Val de Seine (www.ileseguin-rivesdeseine.fr) | 2024–Présent :</strong> Upgrade Drupal 11, thématisation avancée et relation client.<br><strong>AgroParisTech (www.agroparistech.fr) | 2022–Présent :</strong> Conflits d\'autoloading (<code>ViewsConfigUpdater</code>), fuites mémoire, audit SSO SimpleSAMLphp.<br><strong>Conseil Départemental de l\'Aisne (www.aisne.com) | 2019–Présent :</strong> TMA, évolutions Drupal 8 à 11.<br><strong>Plateforme Photographique (2026) :</strong> Thème Drupal 11 SDC, Twig modulaire, tri multi-niveaux (<code>field_ordre</code>), pagination dynamique et préprocess PHP.<br><strong>Autres références publiques :</strong> ENS Paris-Saclay, ENSAL Lyon, Univ. d\'Artois, Antilles Mémoires, GHT Nièvre (ghtnievre.fr), Nièvre Numérique (nievrenumerique.com), Tarn-et-Garonne (tarnetgaronne.fr).',
+        cv_sec_skills: "Compétences Techniques",
+        cv_skills_body: "<strong>CMS & Frameworks :</strong> Drupal 7, 8, 9, 10, 11 (Core, API, Drush).<br><strong>Langages :</strong> PHP 8.x, JavaScript (ES6+), Twig, SQL, Python.<br><strong>Frontend & Thématisation :</strong> Single Directory Components (SDC), Twig, BEM, Storybook, Swiper JS, CSS3/SASS.<br><strong>Ingénierie de Données :</strong> Migrate API, Custom Source Plugins, scripts SQL.<br><strong>DevOps & Serveurs :</strong> Docker, DDEV, Apache Solr, Nginx/Apache, Linux, déploiements SSH.<br><strong>Bases de Données & Outils :</strong> MySQL, MariaDB, Git/GitLab, Redmine, Jira, PHPStorm.",
+        cv_sec_edu: "Formation & Certifications",
+        cv_edu_body: "<strong>Master Professionnel en Ingénierie des Systèmes d'Information</strong> — ENICarthage (2014–2016)<br><strong>Licence Appliquée en Administration des Réseaux & Services</strong> — ENICarthage (2011–2014)<br><strong>Certification Intégration Web</strong> (PHP5, JS, HTML5, CSS3) — GTEC (2017)<br><strong>Académie Cisco CCNA</strong> (Modules 1 à 4) — GTEC (2017)",
+        cv_sec_lang: "Langues & Centres d'Intérêt",
+        cv_lang_body: "<strong>Langues :</strong> Français (Courant) | Anglais (Intermédiaire / Technique) | Arabe (Maternelle)<br><strong>Centres d'intérêt :</strong> Chant choral, voyages, kayak de mer, sport"
+      },
+      en: {
+        nav_role: "Drupal Tech Lead & TMA Lead",
+        nav_skills: "Skills", nav_projects: "Projects", nav_clients: "Clients", nav_cv_sec: "Full CV", nav_contact: "Contact",
+        cv_btn: "CV PDF / A4", cta_cv_pdf: "View / Print CV",
+        hero_badge: "Tech Lead • TMA & SDC Architecture Lead • Remote / Hybrid",
+        hero_title: 'Senior <span class="text-transparent bg-clip-text bg-gradient-to-r from-drupal to-drupal-light">Drupal Developer</span> & Tech Lead',
+        hero_desc: '<strong>8 years of experience</strong> (including <strong>4 years as TMA & L2/L3 support lead</strong>) architecting and maintaining <strong>Drupal 7 to 11</strong> ecosystems for major French public institutions and universities. Specialist in complex backend engineering, high-volume migrations, <strong>SDC / Twig</strong> theming, and DevOps (Docker, DDEV, Solr).',
+        cta_contact: "Contact me",
+        stat_exp: "Years of Drupal experience", stat_yrs_suffix: "&nbsp;yrs", stat_tma: "TMA & L2/L3 Lead", stat_mig: "Migrations Delivered",
+        term_hint: "Click a command to simulate a diagnostic:",
+        term_ready: "✨ Scoping, SDC architecture, migrations & maintenance ready!",
+        skills_kicker: "Expertise & Tech Stack", skills_title: "Core Technical Areas",
+        filter_all: "All", filter_drupal: "Drupal 7–11", filter_frontend: "SDC & Twig", filter_data: "Migrations & SQL", filter_devops: "DevOps, Solr & Tools",
+        sk1_title: "CMS & Frameworks", sk1_desc: "Drupal 7, 8, 9, 10, 11 (Core, API, Drush), CKEditor 5, SimpleSAMLphp, LDAP, Webforms Antibot, and L2/L3 support.",
+        sk2_title: "Frontend & Theming", sk2_desc: "Single Directory Components (SDC) architecture, modular Twig, BEM, Storybook, Swiper JS, CSS3/SASS, and ES6/ESM.",
+        sk3_title: "Data Engineering", sk3_desc: "Migrate API, Custom Source Plugins, SQL scripts, MySQL, MariaDB, truncation fixes, and Tourinsoft / Mailchimp APIs.",
+        sk4_title: "DevOps, Servers & Tools", sk4_desc: "Docker, DDEV, Apache Solr (Heap & facets), Nginx/Apache, Linux, SSH, Memcache, Git/GitLab, Redmine, Jira, PHPStorm.",
+        proj_kicker: "Key Deliverables", proj_title: "Institutional Projects & Architectures", proj_desc: "Design, technical architecture, L2/L3 application maintenance (TMA), and system administration for high-traffic platforms.",
+        site_link: "Visit",
+        p1_tag: "BNU STRASBOURG • 2020–Present", p1_title: "National and University Library of Strasbourg",
+        p1_desc: "Led Drupal 11 upgrade, CKEditor 4 to 5 overhaul, and ES6/ESM rewrite of custom <code>bnu-btgrid</code> module. Diagnosed critical Apache Solr incidents (Heap memory, facets), managed <code>bnu@prod24</code> infra, SSH deployments, and Docker Solr.",
+        p2_desc: "Led complex Drupal 11 migration, resolved SQL truncation errors on <code>field_cout</code>, and dynamically converted schema to <code>string_long</code>.",
+        p2_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> Migrate API • SQL Engineering',
+        p3_tag: "SDC ARCHITECTURE • 2026", p3_status: '<i class="fa-solid fa-code"></i> In progress', p3_title: "Photography Platform — SDC Theme",
+        p3_desc: "Built a custom Drupal 11 theme using Single Directory Components (SDC) with modular Twig templates (galleries, series, collections), multi-level sorting algorithm (<code>field_ordre</code>), dynamic pagination, and PHP preprocess.",
+        p3_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> SDC • Modular Twig • PHP 8',
+        p4_tag: "PSL • 2020–Present", p4_title: "Paris Sciences & Lettres University",
+        p4_desc: "Operational maintenance (MCO), production server administration (<code>psl15web</code>), continuous deployments, critical security patches, and dedicated technical support.",
+        p4_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> MCO • Prod Admin & Security',
+        p5_tag: "AGROPARISTECH • 2022–Present",
+        p5_desc: "Resolved complex autoloading conflicts (<code>ViewsConfigUpdater</code>), memory leaks, and SimpleSAMLphp SSO audit (account deduplication).",
+        p5_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> SimpleSAMLphp SSO • Performance',
+        p6_tag: "VAL DE SEINE • 2024–Present", p6_title: "SPL Val de Seine & Rives de Seine",
+        p6_desc: "Drupal 11 upgrade, advanced theming, and direct technical client management for the Île Seguin–Rives de Seine development.",
+        p6_foot: '<i class="fa-solid fa-check text-drupal mr-1"></i> D11 Upgrade • Client Relations',
+        cli_kicker: "Ecosystem & Clients", cli_title: "Public Sector Reference Portfolio", cli_desc: "Key technical point of contact ensuring end-to-end delivery from scoping to operational maintenance.",
+        c1_title: "Aisne Departmental Council", c1_desc: 'TMA (2019–Present), continuous Drupal 8 to 11 upgrades, and production incident resolution • <a href="https://www.aisne.com" target="_blank" rel="noopener" class="text-drupal underline">aisne.com</a>.',
+        c2_desc: "Full D7→D11 migrations, custom Migrate plugins, <code>workbench_moderation</code>, LDAP, and Tourinsoft API (incl. Antilles Mémoires).",
+        c3_desc: 'Nièvre Territorial Hospital Group • <a href="https://www.ghtnievre.fr/fr" target="_blank" rel="noopener" class="text-emerald-600 underline">ghtnievre.fr</a>.',
+        c4_title: "Nièvre Numérique", c4_desc: 'Departmental digital infrastructure portal • <a href="https://www.nievrenumerique.com/" target="_blank" rel="noopener" class="text-purple-600 underline">nievrenumerique.com</a>.',
+        c5_title: "Tarn-et-Garonne Departmental Council", c5_desc: 'Departmental institutional portal • <a href="https://www.tarnetgaronne.fr/" target="_blank" rel="noopener" class="text-amber-600 underline">tarnetgaronne.fr</a>.',
+        c6_title: "Cross-Functional & DevOps", c6_desc: "DDEV / Docker Compose (OpenSSL/Node, inotify, ddev-router), CKEditor 5 icons, Antibot, Mailchimp OAuth, and Memcache tuning.",
+        cvsec_kicker: "Detailed Curriculum Vitae", cvsec_title: "CV — Yosra Rouissi", cvsec_print_btn: "A4 View / Print PDF",
+        exp1_date: "Apr 2018 — Present",
+        cv_exp2_role: "Software Developer — Renaud Consulting", cv_exp2_role_modal: "Software Developer — Renaud Consulting | Nov 2017 – Feb 2018",
+        cv_exp2_date: "Nov 2017 – Feb 2018",
+        cv_exp2_body: "Developed key modules for a Video-on-Demand (VOD) platform: XML data processing, Python scripts, and PHP backend logic.",
+        cnt_kicker: "Direct Contact", cnt_title: "Let's discuss your Drupal projects or roles",
+        cnt_desc: "Based in <strong>Tunis, Tunisia</strong>, open to Drupal Tech Lead, TMA Lead roles, or remote / hybrid opportunities.",
+        f_name: "Name / Company", f_email: "Work email", f_subj: "Subject", f_msg: "Message", f_send: "Send message",
+        footer_copy: "© 2026 Yosra Rouissi — Senior Drupal Developer | Tech Lead, TMA Lead & SDC Architecture.",
+        footer_cv: "Official A4 CV preview", modal_header: "Official CV Yosra Rouissi (A4 Format)", modal_print: "Print / Save PDF",
+        cv_role: "Senior Drupal Developer | Tech Lead, TMA Lead & SDC Architecture",
+        cv_meta_full: "Tunis, Tunisia • Date of birth: 05/10/1992 • Marital status: Married",
+        cv_sec_prof: "Professional Profile",
+        cv_prof_text: "Senior Drupal Developer and Tech Lead with 8 years of experience (including 4 years as TMA and L2/L3 support lead) in developing, architecting, and maintaining Drupal ecosystems (versions 7 to 11) for major French public institutions and universities. Specialist in complex backend development, high-volume data migrations, modern theming (SDC, Twig), and server infrastructure optimization (Docker, DDEV, Solr). Trusted technical lead ensuring end-to-end project delivery from scoping to MCO.",
+        cv_sec_exp: "Professional Experience",
+        cv_exp1_role: "Senior Drupal Developer, Tech Lead & TMA Lead — Intuitiv Interactive (La Marsa)",
+        cv_exp1_body: '<strong>BNU Strasbourg (www.bnu.fr) | 2020–Present:</strong> Drupal 11 upgrade, CKEditor 4 to 5, ES6/ESM rewrite of <code>bnu-btgrid</code>, Apache Solr diagnostics (Heap, facets), <code>bnu@prod24</code> infra, SSH, and Docker Solr.<br><strong>University of Toulouse - SYGEFOR (mediadoc.univ-toulouse.fr) | 2025–2026:</strong> Complex Drupal 11 migration, SQL truncation fixes on <code>field_cout</code>, and dynamic conversion to <code>string_long</code>.<br><strong>PSL (www.psl.eu) | 2020–Present:</strong> MCO, <code>psl15web</code> server, continuous deployments, security patches.<br><strong>SPL Val de Seine (www.ileseguin-rivesdeseine.fr) | 2024–Present:</strong> Drupal 11 upgrade, advanced theming, and client relations.<br><strong>AgroParisTech (www.agroparistech.fr) | 2022–Present:</strong> Autoloading conflicts (<code>ViewsConfigUpdater</code>), memory leaks, SimpleSAMLphp SSO audit.<br><strong>Aisne Departmental Council (www.aisne.com) | 2019–Present:</strong> TMA, Drupal 8 to 11 upgrades.<br><strong>Photography Platform (2026):</strong> Drupal 11 SDC theme, modular Twig, multi-level sort (<code>field_ordre</code>), dynamic pagination, and PHP preprocess.<br><strong>Additional public references:</strong> ENS Paris-Saclay, ENSAL Lyon, Univ. of Artois, Antilles Mémoires, GHT Nièvre (ghtnievre.fr), Nièvre Numérique (nievrenumerique.com), Tarn-et-Garonne (tarnetgaronne.fr).',
+        cv_sec_skills: "Technical Skills",
+        cv_skills_body: "<strong>CMS & Frameworks:</strong> Drupal 7, 8, 9, 10, 11 (Core, API, Drush).<br><strong>Languages:</strong> PHP 8.x, JavaScript (ES6+), Twig, SQL, Python.<br><strong>Frontend & Theming:</strong> Single Directory Components (SDC), Twig, BEM, Storybook, Swiper JS, CSS3/SASS.<br><strong>Data Engineering:</strong> Migrate API, Custom Source Plugins, SQL scripts.<br><strong>DevOps & Servers:</strong> Docker, DDEV, Apache Solr, Nginx/Apache, Linux, SSH deployments.<br><strong>Databases & Tools:</strong> MySQL, MariaDB, Git/GitLab, Redmine, Jira, PHPStorm.",
+        cv_sec_edu: "Education & Certifications",
+        cv_edu_body: "<strong>Professional Master's in Information Systems Engineering</strong> — ENICarthage (2014–2016)<br><strong>Applied Bachelor's in Network & Services Administration</strong> — ENICarthage (2011–2014)<br><strong>Web Integration Certification</strong> (PHP5, JS, HTML5, CSS3) — GTEC (2017)<br><strong>Cisco CCNA Academy</strong> (Modules 1–4) — GTEC (2017)",
+        cv_sec_lang: "Languages & Interests",
+        cv_lang_body: "<strong>Languages:</strong> French (Fluent) | English (Intermediate / Technical) | Arabic (Native)<br><strong>Interests:</strong> Choral singing, travel, sea kayaking, sports"
+      }
+    };
+
+    let currentLang = localStorage.getItem('lang') || 'fr';
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('lang', lang);
+      document.documentElement.lang = lang;
+      document.getElementById('lang-btn').textContent = lang === 'fr' ? 'EN' : 'FR';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key] !== undefined) {
+          el.innerHTML = i18n[lang][key];
+        }
+      });
+    }
+
+    function toggleLang() {
+      applyLanguage(currentLang === 'fr' ? 'en' : 'fr');
+    }
+
     window.addEventListener('scroll', () => {
       const scrollTop = window.scrollY;
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
@@ -705,6 +928,7 @@
     });
 
     document.addEventListener("DOMContentLoaded", () => {
+      applyLanguage(currentLang);
       document.querySelectorAll('.counter').forEach(counter => {
         const target = +counter.dataset.target;
         let count = 0;
@@ -732,15 +956,10 @@
     function runTerminal(cmd) {
       const out = document.getElementById('terminal-output');
       let text = "";
-      if(cmd === 'status') {
-        text = `$ drush status\n Drupal version   : 11.2.0\n PHP version      : 8.3.4\n Site path        : sites/default\n Config sync dir  : config/sync`;
-      } else if(cmd === 'solr') {
-        text = `$ solr-status --core=bnu_prod24\n Status           : UP & Running\n Heap memory      : Tuned (2GB allocated, 0 OOM)\n Facets indexing  : Optimized (14ms avg response)`;
-      } else if(cmd === 'migrate') {
-        text = `$ drush migrate:import sygefor_d11\n [notice] Schema field_cout converted to string_long.\n [notice] 0 SQL truncation errors detected.\n ✨ SYGEFOR D11 migration completed successfully.`;
-      } else if(cmd === 'sdc') {
-        text = `$ twig --inspect-sdc photo_gallery\n Component        : components/gallery-grid\n Sort algorithm   : Multi-level field_ordre active\n Pagination       : Dynamic inter-gallery enabled`;
-      }
+      if (cmd === 'status') text = `$ drush status\n Drupal version   : 11.2.0\n PHP version      : 8.3.4\n Site path        : sites/default\n Config sync dir  : config/sync`;
+      else if (cmd === 'solr') text = `$ solr-status --core=bnu_prod24\n Status           : UP & Running\n Heap memory      : Tuned (2GB allocated, 0 OOM)\n Facets indexing  : Optimized (14ms avg response)`;
+      else if (cmd === 'migrate') text = `$ drush migrate:import sygefor_d11\n [notice] field_cout schema converted to string_long.\n [notice] 0 SQL truncation errors detected.\n ✨ SYGEFOR D11 migration completed successfully.`;
+      else if (cmd === 'sdc') text = `$ twig --inspect-sdc photo_gallery\n Component        : components/gallery-grid\n Sort algorithm   : Multi-level field_ordre active\n Pagination       : Dynamic inter-gallery enabled`;
       out.innerHTML += `<br><span class="text-drupal-light">$ ${cmd}</span><br><span class="text-slate-300">${text.replace(/\n/g, '<br>')}</span>`;
       out.scrollTop = out.scrollHeight;
     }
@@ -763,11 +982,7 @@
       btn.classList.add('bg-drupal', 'text-white');
 
       document.querySelectorAll('.skill-card').forEach(card => {
-        if (category === 'all' || card.dataset.category === category) {
-          card.style.display = 'block';
-        } else {
-          card.style.display = 'none';
-        }
+        card.style.display = (category === 'all' || card.dataset.category === category) ? 'block' : 'none';
       });
     }
 
@@ -794,10 +1009,9 @@
 
     function handleContactSubmit(e) {
       e.preventDefault();
-      const form = e.target;
-      const data = new FormData(form);
+      const data = new FormData(e.target);
       const subject = encodeURIComponent(`[Portfolio] ${data.get('subject')} - ${data.get('name')}`);
-      const body = encodeURIComponent(`De: ${data.get('name')} (${data.get('email')})\n\n${data.get('message')}`);
+      const body = encodeURIComponent(`From: ${data.get('name')} (${data.get('email')})\n\n${data.get('message')}`);
       window.location.href = `mailto:Rouissi.yosra@gmail.com?subject=${subject}&body=${body}`;
     }
   </script>
